@@ -1,0 +1,12 @@
+[
+    Home,
+    Documents,
+    Downloads,
+    Music,
+    Pictures,
+    Videos,
+    Path("/home/earthbert/Games"),
+    Path("/home/earthbert/Tresorit Root"),
+    Path("/home/earthbert/Projects"),
+    Path("/home/earthbert/.local/share/Steam/steamapps/common"),
+]

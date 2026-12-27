@@ -1,0 +1,6 @@
+{{- if ne .chezmoi.hostname "titanium" }}
+.config/umbriel/titanium.toml
+{{- end }}
+{{- if ne .chezmoi.hostname "hematite" }}
+.config/umbriel/hematite.toml
+{{- end }}

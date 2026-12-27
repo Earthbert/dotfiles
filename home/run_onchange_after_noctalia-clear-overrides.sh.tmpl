@@ -1,0 +1,3 @@
+#!/bin/sh
+# config hash: {{ include "dot_config/noctalia/config.toml" | sha256sum }}
+rm -f "${XDG_STATE_HOME:-$HOME/.local/state}/noctalia/settings.toml"

@@ -1,0 +1,15 @@
+{
+    (
+        modifiers: [
+            Super,
+        ],
+    ): System(Launcher),
+    (
+        modifiers: [
+            Ctrl,
+            Alt,
+        ],
+        key: "t",
+        description: Some("terminal"),
+    ): Spawn("cosmic-term"),
+}

@@ -1,0 +1,183 @@
+[bar.default]
+background_opacity = 0.99999997764825821
+contact_shadow = true
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+margin_edge = 0
+margin_ends = 0
+margin_opposite_edge = 0
+padding = 10
+radius = 0
+scale = 1.350000012665987
+thickness = 40
+
+[control_center]
+sidebar = "full"
+sidebar_section = "full"
+width = 900
+
+[dock]
+enabled = false
+
+[lockscreen]
+transition = [ "honeycomb" ]
+transition_duration = 2000
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1163.5
+    cy = 1143.5570068359375
+    output = "DP-2"
+    placement_height = 1309.0
+    placement_width = 2327.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1318.666748046875
+    output = "HDMI-A-1"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1024.0
+    cy = 1134.4000244140625
+    output = "eDP-1"
+    placement_height = 1280.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell]
+avatar_path = "/home/earthbert/Pictures/Avatars/208wb2.jpg"
+clipboard_enabled = false
+clipboard_keep_from_closed_apps = false
+font_family = "Droid Sans"
+polkit_agent = true
+settings_show_advanced = false
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.panel]
+    launcher_placement = "floating"
+
+    [shell.screenshot]
+    annotate = true
+    directory = "/home/earthbert/Pictures/Screenshots"
+    show_cursor = true
+
+    [shell.window_switcher]
+    mru = true
+
+[theme]
+builtin = "Catppuccin"
+mode = "dark"
+shell_mode = "dark"
+source = "wallpaper"
+terminal_colors = "standard"
+wallpaper_scheme = "m3-rainbow"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [ "zed" ]
+
+[wallpaper.default]
+path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+
+[wallpaper.last]
+path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.network]
+show_label = false
+vpn_status = "both"

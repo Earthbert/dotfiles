@@ -1,0 +1,11 @@
+# ==============================================================================
+# Outputs
+# Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
+# https://docs.noctalia.dev/umbriel/outputs/
+#
+[output."Dell Inc. AW2724DM 43N1JV3"]
+mode = "2560x1440@165"
+position = [0, 0]
+scale = 1.1
+vrr = "fullscreen"
+hdr = "auto"

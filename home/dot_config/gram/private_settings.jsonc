@@ -1,0 +1,101 @@
+// Gram settings
+//
+// For information on how to configure Gram, see the Gram
+// documentation: gram://docs/configuring-gram
+//
+// To see all of Gram's default settings without changing your
+// custom settings, run `gram: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+//
+{
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "status_bar": {
+    "icon_size": "large",
+    "position": "bottom"
+  },
+  "lsp": {
+    "tombi": {
+      "binary": {
+        "allow_binary_download": true
+      },
+      "enable_lsp_tasks": true
+    },
+    "json-language-server": {
+      "binary": {
+        "allow_binary_download": true
+      },
+      "enable_lsp_tasks": true
+    }
+  },
+  "title_bar": {
+    "show": true,
+    "show_user_picture": true,
+    "show_menus": false,
+    "show_user_menu": true,
+    "show_sign_in": false
+  },
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "button": true,
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "tree_view": false,
+    "dock": "left"
+  },
+  "disable_ai": true,
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "terminal": {
+    "font_weight": 400.0,
+    "font_size": 15.0,
+    "font_family": "SpaceMono Nerd Font Mono",
+    "cursor_shape": "bar",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": true,
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": true,
+    },
+  },
+  "base_keymap": "VSCode",
+  "agent": {
+    "dock": "right",
+    "enabled": true,
+    "button": true,
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "search": {
+    "include_ignored": false,
+  },
+  "minimap": {
+    "thumb": "always",
+  },
+  "buffer_font_family": "SpaceMono Nerd Font Mono",
+  "show_whitespaces": "all",
+  "wrap_guides": [],
+  "ui_font_size": 20.0,
+  "buffer_font_size": 18.0,
+  "theme": {
+    "mode": "system",
+    "light": "Melange Light",
+    "dark": "Noctalia Dark",
+  },
+}

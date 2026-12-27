@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Big Picture Remote
+GenericName=Big Picture Remote
+Categories=Games
+Terminal=false
+Type=Application
+Exec=flatpak run com.moonlight_stream.Moonlight stream hematite "Steam Big Picture" --display-mode fullscreen
+MimeType=x-scheme-handler/steam;x-scheme-handler/steamlink;
+Icon=steam

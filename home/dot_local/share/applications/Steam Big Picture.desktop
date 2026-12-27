@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Big Picture
+GenericName=Big Picture
+Categories=Games
+Terminal=false
+Type=Application
+Exec=steam steam://open/bigpicture
+MimeType=x-scheme-handler/steam;x-scheme-handler/steamlink;
+Icon=steam
