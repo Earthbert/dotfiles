@@ -52,7 +52,6 @@ natural_scroll = true
 "Mod+F1" = { action = "spawn umbriel msg cheatsheet-toggle ", repeat = false }
 "Mod+Shift+E" = { action = "spawn luciole", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+Escape" = "session-quit"
 "Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 

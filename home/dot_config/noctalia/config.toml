@@ -167,13 +167,16 @@ wallpaper_scheme = "m3-rainbow"
     community_ids = [ "zed" ]
 
 [wallpaper.default]
-path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+path = "/home/earthbert/Pictures/Wallpapers/The_Backwater.png"
 
 [wallpaper.last]
-path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+path = "/home/earthbert/Pictures/Wallpapers/The_Backwater.png"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/earthbert/Pictures/Wallpapers/The_Backwater.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/earthbert/Pictures/Wallpapers/qvyci631v9pg1.png"
+path = "/home/earthbert/Pictures/Wallpapers/The_Backwater.png"
 
 [widget.media]
 hide_when_no_media = true
