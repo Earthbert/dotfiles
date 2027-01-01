@@ -6,7 +6,7 @@
 files = []
 
 [include.optional]
-files = ["titanium.toml", "hematite.toml", "noctalia.toml"]
+files = ["titanium-outputs.toml", "hematite-outputs.toml", "noctalia.toml", "sunshine-output.toml"]
 
 # ==============================================================================
 # General
@@ -181,10 +181,12 @@ default_pinned = true
 
 [[window_rule]]
 match.app_id = ["^steam$", "^heroic$"]
+default_output = "sunshine"
 default_workspace = 2
 
 [[window_rule]]
 match.app_id = "^steam_app_\\w+$"
+default_output = "sunshine"
 default_workspace = 3
 
 [[window_rule]]

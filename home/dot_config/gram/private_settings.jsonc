@@ -8,6 +8,11 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 //
 {
+  "node": {
+    "allow_npm_install": true,
+    "allow_prettier_download": true,
+    "allow_binary_download": true
+  },
   "tabs": {
     "file_icons": true,
     "git_status": true
@@ -20,6 +25,12 @@
     "position": "bottom"
   },
   "lsp": {
+    "bash-language-server": {
+      "binary": {
+        "allow_binary_download": true
+      },
+      "enable_lsp_tasks": true
+    },
     "tombi": {
       "binary": {
         "allow_binary_download": true
